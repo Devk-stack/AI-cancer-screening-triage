@@ -1,0 +1,5 @@
+size_tier,patients,malignant,malignant_pct,flagged_pct,avg_risk
+Q1 smallest,143,3.0,2.1,5.6,0.031
+Q2,142,14.0,9.9,18.3,0.097
+Q3,142,59.0,41.5,59.9,0.404
+Q4 largest,142,136.0,95.8,100.0,0.951
