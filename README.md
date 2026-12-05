@@ -24,6 +24,10 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 ## What we recommend
 - Deploy as a second reader that prioritises cases, with clinician review of every flag.
 - Set thresholds from the cost of errors.
+
+> **[Open the live dashboard](https://devk-stack.github.io/AI-cancer-screening-triage/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
+
+![Key chart](charts/01_model_comparison.png)
 - Validate on external data and check subgroup bias before real use.
 - Prefer the explainable model.
 
