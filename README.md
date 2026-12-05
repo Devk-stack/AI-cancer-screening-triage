@@ -4,7 +4,6 @@
 
 ![Key chart](charts/01_model_comparison.png)
 
-
 ## The answer
 **A cross-validated model separates malignant from benign samples with AUC 0.995. Choosing the alert threshold by cost, not the default 0.5, catches 99.5% of cancers (211 of 212) with 50 false alarms.**
 
@@ -18,7 +17,7 @@
 
 ![04 size tiers](charts/04_size_tiers.png)
 
-_Interactive dashboard: download `dashboard.html` and open it in any browser (GitHub shows HTML files as code, not as a page)._
+*Interactive dashboard: [open it live](https://devk-stack.github.io/AI-cancer-screening-triage/dashboard.html) (also in the repo as `dashboard.html`).*
 
 ## What we found
 1. **A simple model is enough.** Logistic regression AUC 0.995 vs gradient boosting 0.994.
@@ -28,7 +27,6 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 ## What we recommend
 - Deploy as a second reader that prioritises cases, with clinician review of every flag.
 - Set thresholds from the cost of errors.
-
 
 - Validate on external data and check subgroup bias before real use.
 - Prefer the explainable model.
